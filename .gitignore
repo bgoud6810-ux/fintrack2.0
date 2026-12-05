@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# FinTrack - Git ignore
+# ---------------------------------------------------------------------------
+
+# Compiled output
+bin/
+out/
+target/
+*.class
+
+# Runtime logs and generated verification reports
+logs/
+*.log
+*.err.tmp
+P1_LIVE_REPORT.txt
+FULL_BANKING_LIVE_REPORT.txt
+WEB_REGISTRATION_REPORT.txt
+
+# Local credentials / environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+.mylogin.cnf
+
+# OS / editor / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.iml
+
+# Local scratch work
+scratch/
